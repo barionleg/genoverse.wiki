@@ -8,6 +8,9 @@ warnung: https://www.ebi.ac.uk/ebisearch/main.cef2c0ff5aead4e5.js
 
 ## genlist
 
+<img width="200" height="28" alt="image" src="https://github.com/user-attachments/assets/ccedbd29-d7a7-4aaa-a91e-8092684c9796" />
+
+
 https://barionleg.github.io/genoverse/utils/alternate_sequence_e622.pdf
 
 ### script
