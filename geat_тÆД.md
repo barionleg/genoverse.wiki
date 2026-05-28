@@ -22,6 +22,8 @@
 
 [რapრkaრ ](https://github.com/barionleg/genoverse/wiki/geat_тÆД)
 
+₽.$. ვინ იცის ეგემ ამატრიცაში თუ (Mamerica; m = т, ვინაიდან შერეული იქნებოდა მაშინ აკადემბურგთა დამწერლობა და როგორც ტექსიცა mexica ) მატერიცაში და კალიასკაზე AMTRAK KARTMA შესაძლოა ქართტასაც ნიშნავდა ... მარსისი კანიონებში გადაღებული "მაცენას ვოქროსი" არ იყოს, რომელიც ზღაპარია, იმისათვის რომ თითქოსდა ადრეც იცოდნენ დაკრისტალება პირობითად ძვირი მეტალებისა თუ მახსოვრობის მქონე კრისტალებისა ... 
+
 <img width="284" height="74" alt="image" src="https://github.com/user-attachments/assets/24172ac8-91ad-49de-b236-431aba31a9fa" />
 ⟨ reværsalt ⟩
 <img width="284" height="74" alt="image" src="https://github.com/user-attachments/assets/98957792-af8a-49b8-957d-bd8c3174bb83" />
