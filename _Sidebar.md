@@ -1,3 +1,11 @@
 # [browserslist](https://browserslist.dev/)
 
 <img width="246" height="140" alt="image" src="https://github.com/user-attachments/assets/f31140ad-609e-4b8b-ba81-90129baec1fa" />
+
+warnung: https://www.ebi.ac.uk/ebisearch/main.cef2c0ff5aead4e5.js
+
+# alternate_sequence_e622.pdf
+
+
+
+
