@@ -8,6 +8,8 @@
 
 ამას კი Physic Chemie Ski d'wÅrdginal Py_C_Ckuü_ზე დავსწერ, ვითარცა დაწერილია И.ВÅРgАвеЛиД3Э ანუ როგორც ბიზანტია & ბაბილონი = Византия & Вавилон ფიზიკა ქიმიის ენად ... აგრეთვე ი. ვორდაველიდე ტრი ე ასე (სადაც ი ვორდ = სიტყვაში ველი ტრი დეში, ეგ წაღმა და უკუღმა მე ვევომ დავხატე ტრიდეშივო ... მასთეა იგი ...) იქნება იქაურულად, ხოლო ჩვენებურად როგორც არის ვინძლოw ...
 
+[რapრkaრ ](https://github.com/barionleg/genoverse/wiki/geat_тÆД)
+
 <img width="284" height="74" alt="image" src="https://github.com/user-attachments/assets/24172ac8-91ad-49de-b236-431aba31a9fa" />
 
 <img width="284" height="74" alt="image" src="https://github.com/user-attachments/assets/98957792-af8a-49b8-957d-bd8c3174bb83" />
