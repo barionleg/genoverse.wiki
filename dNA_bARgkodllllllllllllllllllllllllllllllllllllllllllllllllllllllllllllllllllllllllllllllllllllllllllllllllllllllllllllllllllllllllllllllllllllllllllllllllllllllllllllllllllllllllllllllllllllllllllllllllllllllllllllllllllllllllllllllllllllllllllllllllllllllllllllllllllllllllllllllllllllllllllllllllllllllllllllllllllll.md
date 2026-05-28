@@ -1,3 +1,6 @@
+[dNA_bARgkodllllllllllllll](https://github.com/barionleg/genoverse/wiki/dNA_bARgkodllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll)
+
+
 ბ. ₽჻ Åsternak.com = мосიкаЛ гет ©A
 
 # When I 💽 code speiskit relative egzoplanets visualisation I get 🐐 in code such codé i https://www.asterank.com/exoplanets betaversion med georgiska tider i main.js epoque: `if(obj['p_temp']<323.16&&obj['p_temp']>273.16&&obj['p_radius']<100){heatcolor=new THREE.Color(0x00ff00);}` 
