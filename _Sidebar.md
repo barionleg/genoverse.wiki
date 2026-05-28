@@ -6,6 +6,9 @@ warnung: https://www.ebi.ac.uk/ebisearch/main.cef2c0ff5aead4e5.js
 
 # alternate_sequence_e622.pdf
 
-utils/alternate_sequence_e622.pdf
+https://barionleg.github.io/genoverse/utils/alternate_sequence_e622.pdf
+
+
+
 
 
